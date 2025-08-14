@@ -1,0 +1,93 @@
+.classAlign {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        grid-template-rows: 400px;
+        grid-gap: 20px;
+        margin: 20px;
+    }
+
+    .classData {
+        width: 100%;
+        background-color: aquamarine;
+        padding: 20px;
+    }
+
+    #classForm {
+        margin: auto;
+        width: 100%;
+    }
+
+    #classForm input {
+        padding: 10px;
+        margin-right: 10px;
+        /* display: inline-block; */
+        border: 1px solid #ccc;
+        box-sizing: border-box;
+        border-radius: 5px;
+    }
+
+    #classForm select {
+        padding: 10px;
+        margin-right: 10px;
+        /* display: inline-block; */
+        border: 1px solid #ccc;
+        box-sizing: border-box;
+        border-radius: 5px;
+    }
+
+    #classForm input:focus {
+        outline: none;
+    }
+
+    #classForm div {
+        display: flex;
+        flex-direction: column;
+        /* Stack label and input vertically */
+        margin-bottom: 15px;
+    }
+
+    table,
+    td,
+    th {
+        border: 1px solid #ddd;
+        text-align: left;
+
+    }
+
+    table {
+        border-collapse: collapse;
+        width: 100%;
+        /* margin: auto; */
+        margin-top: 12px;
+    }
+
+    th,
+    td {
+        padding: 15px;
+        text-align: center;
+    }
+
+    tr>th {
+        background-color: teal;
+        color: white;
+    }
+
+    .td6 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .td6>button {
+        margin-right: 10px;
+        color: white;
+        border-radius: 5px;
+        padding: 5px 10px;
+        border: none;
+        cursor: pointer;
+    }
+
+    .clabtn {
+        margin-left: 79px;
+        width: 180px;
+    }
